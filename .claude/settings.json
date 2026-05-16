@@ -4,7 +4,7 @@
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-github"],
       "env": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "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"
+        "GITHUB_PERSONAL_ACCESS_TOKEN": ""
       }
     }
   },
