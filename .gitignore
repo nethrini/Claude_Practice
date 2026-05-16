@@ -1,0 +1,17 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Claude_Code.Tests/bin/Debug
+/.vs/Claude_Code/config
+/.vs/Claude_Code/FileContentIndex
+/.vs/Claude_Code/v17/.suo
+/Claude_Code/bin/Debug/net8.0
+/Claude_Code/obj/Debug/net8.0/ref
+/Claude_Code/obj/Debug/net8.0/refint
+/Claude_Code/obj/Debug/net8.0/Claude_C.FC975E25.Up2Date
+/Claude_Code/obj/Debug/net8.0/apphost.exe
+/.vs/Claude_Code/CopilotIndices/17.14.1661.41761
+/Claude_Code/obj/Debug/net8.0
+/Claude_Code.Tests/obj/Debug
+/Claude_Code.Tests/obj

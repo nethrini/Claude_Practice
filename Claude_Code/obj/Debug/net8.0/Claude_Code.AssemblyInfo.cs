@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Claude_Code")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8493b2b6b357c65b50e3f85dbd72b3836c5750eb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Claude_Code")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Claude_Code")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
