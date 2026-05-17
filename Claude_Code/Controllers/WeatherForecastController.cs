@@ -29,5 +29,10 @@ namespace Claude_Code.Controllers
             })
             .ToArray();
         }
+         [HttpGet(Name = "gettestapi")]
+        public string Test()
+        {
+            return "Test";
+        }
     }
 }
